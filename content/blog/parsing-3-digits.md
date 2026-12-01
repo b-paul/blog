@@ -13,7 +13,7 @@ there was this super super cool post from a few years ago titled [the world's sm
 the fun obversation made was that every line of input in the problem was exactly four bytes, and so each line could be treated instead as a u32 in little endian!
 then some maths could be done to find a quick way to translate this u32 into the desired answer.
 
-today's problem also has every line of input being four lines, but here they are three digit numbers, so we are now tasked with trying to parse three digit numbers as quickly as we can, without caring at all about input validation!
+today's problem also has every line of input being four bytes, but here they are three digit numbers, so we are now tasked with trying to parse three digit numbers as quickly as we can, without caring at all about input validation!
 
 we should first make a tester thingy
 ```rs
