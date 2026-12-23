@@ -1,4 +1,7 @@
 # The URL the site will be built for
+title = "bpaul website"
+author = "bpaul"
+
 base_url = "https://bpaul.xyz"
 
 skip_content_templating = ["*.md"]
