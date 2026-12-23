@@ -1,5 +1,6 @@
 +++
 title = "BushBash CTF 2026 (\\langle\\rangle)*6 writeup"
+authors = ["bpaul"]
 date = 2026-08-02
 +++
 

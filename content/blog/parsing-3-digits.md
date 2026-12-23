@@ -1,6 +1,7 @@
 +++
 title = "Parsing 3 digit numbers fast"
 date = 2026-12-01
+authors = ["bpaul"]
 
 [extra]
 latex = true
