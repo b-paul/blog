@@ -1,6 +1,5 @@
 +++
 title = "BKCTF Dogtrack writeup"
-authors = ["bpaul"]
 date = 2026-02-28
 +++
 
